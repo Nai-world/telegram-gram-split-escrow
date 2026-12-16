@@ -1,0 +1,29 @@
+{
+  "method": "sendWidget",
+  "bot_api_version": "10.5",
+  "params": {
+    "chat_id": -1001982736450,
+    "widget_id": "gram_split_lisbon_dinner_01",
+    "title": "Seafood & Wine · Time Out Market",
+    "fallback_text": "Split 132.0 GRAM (4 shares · 33.0 GRAM each) via Telegram Gram Wallet",
+    "ton_wallet_requirements": {
+      "version": "V5R1",
+      "network": "mainnet",
+      "query_types": [
+        "WidgetQueryTypeSentTransaction",
+        "WidgetQueryTypeSignData"
+      ]
+    },
+    "state": {
+      "currency": "GRAM",
+      "base_total_nano": "120000000000",
+      "tip_percent": 10,
+      "shares": [
+        { "member": "Alex", "share_nano": "33000000000", "paid": true },
+        { "member": "Maya", "share_nano": "33000000000", "paid": true },
+        { "member": "You",  "share_nano": "33000000000", "paid": false },
+        { "member": "Leo",  "share_nano": "33000000000", "paid": false }
+      ]
+    }
+  }
+}
